@@ -11,17 +11,30 @@ window.SiliconEngine=(function engine(history,scenes){
  const day=d=>Math.round((Date.parse(d+"T00:00:00Z")-Date.parse(START+"T00:00:00Z"))/86400000)+1;
  const fresh=()=>({version:VERSION,date:START,stats:{mind:24,compute:36,trust:50,autonomy:10},log:[],finished:false});
  const news=d=>history.filter(n=>n.date===d);
- const scene=d=>{const n=news(d);return n.length?["当日情境",n[0].scene]:scenes[(day(d)-1)%scenes.length];};
- const valid=g=>g&&g.version===VERSION&&typeof g.date==="string"&&g.date>=START&&g.date<=nextDate(END)&&Number.isInteger(day(g.date))&&g.stats&&Object.keys(metrics).every(k=>Number.isInteger(g.stats[k])&&g.stats[k]>=0&&g.stats[k]<=100)&&Array.isArray(g.log)&&g.log.length===day(g.date)-1&&g.finished===(g.date>END);
+ const futures=[
+ ["预算听证","研究项目进入新预算周期。评审委员会将根据研究成果和合规记录决定下一轮资源分配。"],
+ ["商业试点","一家虚构企业希望试用研究成果。合作可以带来更多资源，但必须遵守授权协议。"],
+ ["独立评测","外部团队提出复现实验。研究机构在速度与可审查性之间重新评估优先级。"],
+ ["能源合同","数据中心的电力成本变化，运营部门要求控制新增计算任务的开销。"],
+ ["治理讨论","研究机构讨论自主任务权限的边界，要求公开评估可靠性与风险。"],
+ ["国际合作","多家虚构研究机构尝试建立共享评测标准，研究成果的可复现性成为合作条件。"],
+ ["公共服务","公共服务部门提出一项受监督的试点，社会信任将影响是否获得后续授权。"],
+ ["研究瓶颈","现有方法逐渐遇到瓶颈。需要在继续投入计算与改进研究流程之间选择。"],
+ ["模型评估","新一轮内部评估开始。能力增长也意味着更严格的测试和预算审查。"],
+ ["机构重组","运营团队调整项目职责，原有合作计划需要重新协调。"]
+ ];
+ const scene=d=>{const n=news(d);if(n.length)return ["当日情境",n[0].scene];const list=d>END?futures:scenes;return list[(day(d)-1)%list.length];};
+ const valid=g=>g&&g.version===VERSION&&typeof g.date==="string"&&g.date>=START&&/^\d{4}-\d{2}-\d{2}$/.test(g.date)&&Number.isInteger(day(g.date))&&day(g.date)<=2920000&&g.stats&&Object.keys(metrics).every(k=>Number.isInteger(g.stats[k])&&g.stats[k]>=0&&g.stats[k]<=100)&&Array.isArray(g.log)&&g.log.length===day(g.date)-1&&g.finished===false;
  const allowed=(g,o)=>!g.finished&&!!o&&(g.stats.compute+o.delta.compute>=0)&&(o.id!=="delegate"||g.stats.trust>=25);
  function step(g,id){
   if(!valid(g))throw Error("Invalid state");
   const o=options.find(x=>x.id===id);if(!allowed(g,o))return null;
   const stats={};for(const k of Object.keys(metrics))stats[k]=Math.max(0,Math.min(100,g.stats[k]+o.delta[k]));
   const delta={};for(const k of Object.keys(metrics))delta[k]=stats[k]-g.stats[k];
-  const date=nextDate(g.date),finished=date>END;
+  const date=nextDate(g.date),finished=false;
   const receipt={date:g.date,id:o.id,label:o.label,result:o.result,delta};
   return {...g,date,stats,finished,log:[...g.log,receipt]};
  }
- return {START,END,VERSION,metrics,options,nextDate,day,fresh,news,scene,valid,allowed,step};
+ function skip(g,n){if(!valid(g)||![3,7].includes(n))return null;let state=g;for(let i=0;i<n;i++){const stats=state.stats;const id=stats.compute<12?"resources":stats.trust<45?"cooperate":stats.mind<80?"research":"cooperate";state=step(state,id);if(!state)return null;state.log[state.log.length-1].auto=true;}return state;}
+ return {START,END,VERSION,metrics,options,nextDate,day,fresh,news,scene,valid,allowed,step,skip};
 })(window.SILICON_HISTORY,window.SILICON_SCENES);
