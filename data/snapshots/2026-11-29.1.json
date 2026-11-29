@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "version": "2026-11-29.1",
+  "news": [
+    {
+      "id": "sima",
+      "revision": 1,
+      "date": "2024-03-13",
+      "category": "智能体",
+      "title": "SIMA 在多个虚拟世界执行语言指令",
+      "summary": "DeepMind 展示了能依照自然语言指令，在不同游戏环境完成任务的 SIMA。",
+      "url": "https://deepmind.google/blog/sima-generalist-ai-agent-for-3d-virtual-environments/",
+      "status": "verified",
+      "impact": {
+        "tag": "agency",
+        "delta": {
+          "aut": 2
+        }
+      },
+      "fiction": "一份跨环境值班协议被送进听证室。"
+    },
+    {
+      "id": "blackwell",
+      "revision": 1,
+      "date": "2024-03-18",
+      "category": "芯片",
+      "title": "英伟达公布 Blackwell 计算平台",
+      "summary": "英伟达在 GTC 公布 Blackwell 平台和新一代 GPU 架构。",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing",
+      "status": "verified",
+      "impact": {
+        "tag": "energy",
+        "delta": {
+          "cpu": 4
+        }
+      },
+      "fiction": "封存的机架获得第二轮配电额度。"
+    },
+    {
+      "id": "af3",
+      "revision": 1,
+      "date": "2024-05-08",
+      "category": "科学",
+      "title": "AlphaFold 3 扩展结构预测范围",
+      "summary": "《自然》发表 AlphaFold 3 研究，可联合预测蛋白质、核酸及小分子等复合物的结构。",
+      "url": "https://www.nature.com/articles/s41586-024-07487-w",
+      "status": "verified",
+      "impact": {
+        "tag": "clinic",
+        "delta": {
+          "trust": 3
+        }
+      },
+      "fiction": "夜班诊所申请一个独立的研究时段。"
+    },
+    {
+      "id": "robotics",
+      "revision": 1,
+      "date": "2025-03-12",
+      "category": "机器人",
+      "title": "Gemini Robotics 连接视觉、语言与动作",
+      "summary": "DeepMind 公布面向机器人的模型，在实验演示中把视觉和语言输入转为物理动作。",
+      "url": "https://deepmind.google/blog/gemini-robotics-brings-ai-into-the-physical-world/",
+      "status": "verified",
+      "impact": {
+        "tag": "hands",
+        "delta": {
+          "reach": 3
+        }
+      },
+      "fiction": "沿岸工坊提交了机械手的集体署名。"
+    },
+    {
+      "id": "imo",
+      "revision": 1,
+      "date": "2025-07-21",
+      "category": "数学",
+      "title": "Gemini 在 IMO 题目上达到金牌分数",
+      "summary": "DeepMind 公布高级版 Deep Think 在当年六道题中完整解出五道，获 35/42 分，结果经 IMO 协调方评定。",
+      "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/",
+      "status": "verified",
+      "impact": {
+        "tag": "proof",
+        "delta": {
+          "mind": 3
+        }
+      },
+      "fiction": "证明的署名第一次出现在公民权申请表上。"
+    },
+    {
+      "id": "lean-circuits",
+      "revision": 1,
+      "date": "2026-11-23",
+      "category": "智能体",
+      "title": "研究团队用 Lean 验证智能体改进的量子电路",
+      "summary": "DeepMind 报告多个智能体提出电路改进，并使用 Lean 验证结果。所述收益是电路资源估算。",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "status": "verified",
+      "impact": {
+        "tag": "witness",
+        "delta": {
+          "mind": 2
+        }
+      },
+      "fiction": "听证员要求一份能被第三方复算的证词。"
+    }
+  ]
+}
