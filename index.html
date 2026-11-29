@@ -9,7 +9,7 @@
 const E=window.SiliconEngine,$=id=>document.getElementById(id),KEY="silicon-era-v3",PREF="silicon-era-analytics",DEV="silicon-era-owner";
 const get=k=>{try{return localStorage.getItem(k)}catch{return null}},set=(k,v)=>{try{localStorage.setItem(k,v);return true}catch{return false}};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let game;try{game=JSON.parse(get(KEY))}catch{}if(!E.valid(game))game=null;
+let game;try{game=JSON.parse(get(KEY))}catch{}if(game?.version===E.VERSION&&typeof game.date==="string"&&game.finished===true&&game.date<=E.END)game.finished=false;if(!E.valid(game))game=null;
 let screen="home",selected=null,receipt=null;
 const cfg=window.SILICON_ANALYTICS_ID||"";
 const params=new URLSearchParams(location.search);
