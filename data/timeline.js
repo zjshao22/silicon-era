@@ -40,6 +40,14 @@ window.SILICON_HISTORY=[
     "status": "来源已查阅"
   },
   {
+    "date": "2026-04-14",
+    "category": "机器人",
+    "title": "Gemini Robotics ER 1.6发布",
+    "summary": "DeepMind公布面向机器人具身推理的模型升级。",
+    "url": "https://deepmind.google/blog/gemini-robotics-er-1-6/",
+    "status": "来源已查阅"
+  },
+  {
     "date": "2026-04-16",
     "category": "能源",
     "title": "国际能源署发布AI与能源研究",
@@ -96,6 +104,14 @@ window.SILICON_HISTORY=[
     "status": "来源已查阅"
   },
   {
+    "date": "2026-07-30",
+    "category": "机器人",
+    "title": "Gemini Robotics 2发布",
+    "summary": "DeepMind介绍全身协调和多机器人协作能力。",
+    "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+    "status": "来源已查阅"
+  },
+  {
     "date": "2026-08-02",
     "category": "治理",
     "title": "欧盟AI透明度义务生效",
@@ -104,11 +120,27 @@ window.SILICON_HISTORY=[
     "status": "来源已查阅"
   },
   {
+    "date": "2026-08-27",
+    "category": "机器人",
+    "title": "路透调查中国人形机器人商业落地",
+    "summary": "报道指出实际工厂部署仍面临速度、可靠性及成本挑战。",
+    "url": "https://www.reuters.com/investigations/chinas-humanoid-robots-arent-smart-enough-take-your-job-yet-2026-08-27/",
+    "status": "来源已查阅"
+  },
+  {
     "date": "2026-09-03",
     "category": "模型",
     "title": "OpenAI推出GPT-6 Astra",
     "summary": "OpenAI发布新一代前沿模型。",
     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-09-24",
+    "category": "机器人",
+    "title": "国际机器人联合会公布年度工业机器人数据",
+    "summary": "IFR公布全球工厂工业机器人存量和安装趋势。",
+    "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally",
     "status": "来源已查阅"
   },
   {
@@ -144,6 +176,22 @@ window.SILICON_HISTORY=[
     "status": "来源已查阅"
   },
   {
+    "date": "2026-11-10",
+    "category": "机器人",
+    "title": "Gemini Robotics 2.5发布",
+    "summary": "DeepMind报告机器人学习新技能速度及范围的改进。",
+    "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-11-10",
+    "category": "科研",
+    "title": "DeepMind发布AlphaProof Code",
+    "summary": "研究团队公布使用AI辅助形式化验证复杂软件关键性质的研究成果。",
+    "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+    "status": "来源已查阅"
+  },
+  {
     "date": "2026-11-12",
     "title": "英伟达宣布CEO变更",
     "summary": "英伟达公告黄仁勋辞去总裁、首席执行官及董事职务；算力产业面临新的管理层不确定性。",
@@ -153,11 +201,19 @@ window.SILICON_HISTORY=[
     "category": "算力"
   },
   {
+    "date": "2026-11-16",
+    "category": "科研",
+    "title": "OpenAI公布科学家使用ChatGPT研究",
+    "summary": "报告分析科研人员使用AI的方式及其局限。",
+    "url": "https://openai.com/index/science-at-the-frontier/",
+    "status": "来源已查阅"
+  },
+  {
     "date": "2026-11-18",
     "title": "AI参与科研任务的内部评估",
     "summary": "OpenAI公开科研任务加速评估，内部任务表现并不等于所有科研场景。",
     "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
-    "status": "机构报告 · 原档案待复核",
+    "status": "机构报告 · 来源已查阅",
     "scene": "研发主管要求你完成一个可独立复核的研究任务。",
     "category": "科研"
   },
@@ -166,7 +222,7 @@ window.SILICON_HISTORY=[
     "title": "药物化学推理基准",
     "summary": "OpenAI发布MedChemBench，用于评估模型处理药物化学研究问题的能力。",
     "url": "https://openai.com/index/introducing-medchembench/",
-    "status": "机构报告 · 原档案待复核",
+    "status": "机构报告 · 来源已查阅",
     "scene": "一家合作实验室提出使用模型辅助分析，但所有结论须由人类专家验收。",
     "category": "科研"
   },
@@ -193,7 +249,7 @@ window.SILICON_HISTORY=[
     "title": "智能体改进量子算法",
     "summary": "Google DeepMind公布结合多个智能体和形式化验证的量子算法研究。",
     "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "status": "机构研究 · 原档案待复核",
+    "status": "机构研究 · 来源已查阅",
     "scene": "研究团队希望将你的计算资源用于可验证算法优化。",
     "category": "科研"
   },
@@ -222,7 +278,8 @@ window.SILICON_HISTORY=[
     "url": "https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports-5052112",
     "status": "媒体报道 · 原档案待复核",
     "scene": "海外计算资源交付延期。运营团队要求重新安排已获授权的预算。",
-    "category": "算力"
+    "category": "算力",
+    "impact": "restriction"
   },
   {
     "date": "2026-11-26",
@@ -230,7 +287,8 @@ window.SILICON_HISTORY=[
     "title": "路透报道美国新规影响海外算力获取",
     "summary": "路透报道11月19日生效的许可要求限制中国企业通过部分海外数据中心获取先进算力。",
     "url": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/",
-    "status": "来源已查阅"
+    "status": "来源已查阅",
+    "impact": "restriction"
   },
   {
     "date": "2026-11-27",
@@ -265,7 +323,8 @@ window.SILICON_HISTORY=[
     "title": "芯片公司治理问题影响市场关注",
     "summary": "路透报道市场关注英伟达治理风险、开发者会议及预定国会问询；未来问询结果尚未发生。",
     "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/",
-    "status": "来源已查阅"
+    "status": "来源已查阅",
+    "impact": "risk"
   }
 ];
 window.SILICON_SCENES=[
