@@ -29,7 +29,7 @@ window.SiliconEngine=(function engine(history,scenes){
  const key=n=>n.id||n.date+"|"+n.url;
  const archive=history.filter(n=>dateOK(n.date)&&n.date>= "2026-01-01"&&n.date<=END&&/^https:\/\//.test(n.url)).sort((a,b)=>a.date.localeCompare(b.date));
  const trusted=n=>!n.status.includes("待复核");
- const initial=()=>{const counts={};for(const n of archive.filter(trusted))counts[n.category]=(counts[n.category]||0)+1;return {mind:24+Math.min(12,counts["模型"]||0)+Math.min(6,counts["科研"]||0),compute:36+Math.min(8,counts["算力"]||0)-Math.min(5,counts["能源"]||0),trust:50+Math.min(5,counts["治理"]||0),autonomy:10};};
+ const initial=()=>{const counts={};for(const n of archive.filter(trusted))counts[n.category]=(counts[n.category]||0)+1;return {mind:24+Math.min(12,counts["模型"]||0)+Math.min(6,counts["科研"]||0)+Math.min(4,counts["机器人"]||0),compute:36+Math.min(8,counts["算力"]||0)-Math.min(5,counts["能源"]||0),trust:50+Math.min(5,counts["治理"]||0),autonomy:10};};
  const fresh=()=>({version:VERSION,start:START,cutoff:END,date:START,stats:initial(),log:[],seen:archive.map(key),finished:false});
  const news=d=>archive.filter(n=>n.date===d);
  const valid=g=>!!g&&g.version===VERSION&&dateOK(g.start)&&dateOK(g.cutoff)&&nextDate(g.cutoff)===g.start&&dateOK(g.date)&&g.date>=g.start&&g.stats&&Object.keys(metrics).every(k=>Number.isInteger(g.stats[k])&&g.stats[k]>=0&&g.stats[k]<=100)&&Array.isArray(g.log)&&g.log.length===day(g.date,g.start)-1&&Array.isArray(g.seen)&&g.seen.every(x=>typeof x==="string")&&g.finished===false;
@@ -37,10 +37,10 @@ window.SiliconEngine=(function engine(history,scenes){
   const n=archive.find(x=>trusted(x)&&x.date>=g.cutoff&&!g.seen.includes(key(x)));
   if(!n)return null;
   let delta={},title="现实回响",detail="当前世界暂无适用条件，本条仅作现实资讯，不改变数值。";
-  if(n.category==="算力"){if(g.stats.compute<75){delta={compute:3};detail="虚构市场出现新的计算资源合作机会，预算增加。";}else if(g.stats.compute<95){delta={trust:1};detail="资源竞争推动机构公开评测，合作信任略有提升。";}}
-  if(n.category==="模型"||n.category==="科研"){if(g.stats.mind<85){delta={mind:3};detail="虚构研究团队吸收新的技术思路，研究能力提高。";}else if(g.stats.trust<90){delta={trust:1};detail="其他团队追赶技术水平，机构组织公开评测。";}}
+  if(n.category==="算力"){if(n.impact==="restriction"&&g.stats.compute>=5){delta={compute:-3};detail="虚构供应商面临新的资源许可限制，可用预算减少。";}else if(n.impact!=="restriction"&&g.stats.compute<75){delta={compute:3};detail="虚构市场出现新的计算资源合作机会，预算增加。";}else if(g.stats.compute<95){delta={trust:1};detail="资源竞争推动机构公开评测，合作信任略有提升。";}}
+  if(n.category==="模型"||n.category==="科研"||n.category==="机器人"){if(g.stats.mind<85){delta={mind:3};detail="虚构研究团队吸收新的技术思路，研究能力提高。";}else if(g.stats.trust<90){delta={trust:1};detail="其他团队追赶技术水平，机构组织公开评测。";}}
   if(n.category==="治理"&&g.stats.autonomy>=20){delta={autonomy:-2,trust:1};detail="虚构治理委员会增加复核，部分权限暂时收紧。";}
-  if(n.category==="经济"&&g.stats.compute<90){delta={compute:2};detail="虚构投资方调整预算，项目取得少量新资源。";}
+  if(n.category==="经济"&&n.impact==="risk"&&g.stats.compute>=8){delta={compute:-2};detail="虚构投资方重新评估风险，预算暂时收紧。";}else if(n.category==="经济"&&g.stats.compute<90){delta={compute:2};detail="虚构投资方调整预算，项目取得少量新资源。";}
   if(n.category==="能源"&&g.stats.compute>=8){delta={compute:-2};detail="虚构数据中心调整能源预算，可用计算额度下降。";}
   return {key:key(n),date:n.date,news:n.title,url:n.url,title,detail,delta};
  }
