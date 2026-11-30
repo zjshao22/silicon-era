@@ -325,6 +325,97 @@ window.SILICON_HISTORY=[
     "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/",
     "status": "来源已查阅",
     "impact": "risk"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "国际",
+    "title": "西班牙议会选举出现政党格局变化",
+    "summary": "初步计票显示人民党成为第一大党，后续组阁仍需政治程序；不预设未来政策。",
+    "url": "https://efe.com/english/latest-news/2026-11-30/spain-election-pp-wins-majority-vox/",
+    "status": "媒体报道 · 初步结果",
+    "id": "20261130-spain-election"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "国际",
+    "title": "台湾岛东部海域巡查动态",
+    "summary": "中国海警发布执法巡查通报；台湾海巡部门表示持续监控并反对大陆执法表述。本条仅记录公开信息，不推断冲突升级。",
+    "url": "https://www.ccg.gov.cn/wqzf/202611/t20261130_3296.html",
+    "status": "官方通报 · 各方表述有分歧",
+    "id": "20261130-coast-guard"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "经济",
+    "title": "中国制造业景气小幅回升",
+    "summary": "国家统计局公布11月制造业采购经理指数为49.4，较上月提高0.1个百分点，仍低于50的荣枯线；PMI不等于GDP增速。",
+    "url": "https://www.stats.gov.cn/sj/sjjd/202611/t20261130_1965954.html",
+    "status": "官方统计 · 来源已查阅",
+    "impact": "risk",
+    "id": "20261130-pmi"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "经济",
+    "title": "美股十一月整体承压",
+    "summary": "十一月最后一个交易日美股反弹，但标普500与纳斯达克综合指数整月仍下跌，单日反弹不能确认趋势反转。",
+    "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/",
+    "status": "媒体报道 · 来源已查阅",
+    "id": "20261130-us-market"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "算力",
+    "title": "AWS re:Invent进入会期",
+    "summary": "AWS年度大会启动，官方议程关注AI基础设施、智能体及开发工具。后续产品发布与性能尚不预判。",
+    "url": "https://aws.amazon.com/events/reinvent/",
+    "status": "官方议程 · 新品待复核",
+    "id": "20261130-aws"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "算力",
+    "title": "英伟达扩大海外算力合规措施",
+    "summary": "媒体报道英伟达将落实先进算力远程访问限制，并扩大部分海外客户的合规措施；这是此前政策的执行进展，不重复计入算力限制。",
+    "url": "https://apnews.com/article/5d49d292fa11694f31e006229b9d51c9",
+    "status": "媒体报道 · 执行范围待复核",
+    "id": "20261130-nvidia-compliance"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "机器人",
+    "title": "逐际动力公布机器人技能商城与技能工坊",
+    "summary": "产业媒体报道，公司发布技能交易与开发平台，并宣布生态基金。平台上线不代表已经形成稳定交易或自动改进闭环。",
+    "url": "https://m.jrj.com.cn/madapter/finance/2026/11/30165459322764.shtml",
+    "status": "发布会报道 · 来源已查阅",
+    "id": "20261130-limx"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "科研",
+    "title": "Anthropic披露AI辅助固件安全研究案例",
+    "summary": "公司报告内部模型于9月识别服务器固件中的长期遗留安全问题并参与修复，11月30日公开研究说明。单个案例不能代表总体成功率。",
+    "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+    "status": "机构研究 · 来源已查阅，未独立复现",
+    "id": "20261130-anthropic-research"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "科研",
+    "title": "Axiom公开扩展黎曼假设形式化研究材料",
+    "summary": "11月29日至30日公开全实数域和CM数域相关Lean证明工程，依赖三项外部已发表定理；并非无条件解决通常的黎曼猜想，完整独立验证尚未完成。",
+    "url": "https://github.com/AxiomMath/erh-totally-real",
+    "status": "作者研究主张 · 完整证明待复核",
+    "id": "20261130-axiom-erh"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "科研",
+    "title": "Axiom公开拉马努金—彼得松界的新证明路线",
+    "summary": "作者公布Lean形式化研究材料，原命题由德利涅于1974年证明；新路线与形式化具有研究价值，但不能当作首次解决原命题。",
+    "url": "https://github.com/AxiomMath/RamanujanPetersson",
+    "status": "作者研究材料 · 完整证明待复核",
+    "id": "20261130-axiom-rp"
   }
 ];
 window.SILICON_SCENES=[
