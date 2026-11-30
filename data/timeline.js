@@ -328,52 +328,6 @@ window.SILICON_HISTORY=[
   },
   {
     "date": "2026-11-30",
-    "category": "国际",
-    "title": "西班牙议会选举出现政党格局变化",
-    "summary": "初步计票显示人民党成为第一大党，后续组阁仍需政治程序；不预设未来政策。",
-    "url": "https://efe.com/english/latest-news/2026-11-30/spain-election-pp-wins-majority-vox/",
-    "status": "媒体报道 · 初步结果",
-    "id": "20261130-spain-election"
-  },
-  {
-    "date": "2026-11-30",
-    "category": "国际",
-    "title": "台湾岛东部海域巡查动态",
-    "summary": "中国海警发布执法巡查通报；台湾海巡部门表示持续监控并反对大陆执法表述。本条仅记录公开信息，不推断冲突升级。",
-    "url": "https://www.ccg.gov.cn/wqzf/202611/t20261130_3296.html",
-    "status": "官方通报 · 各方表述有分歧",
-    "id": "20261130-coast-guard"
-  },
-  {
-    "date": "2026-11-30",
-    "category": "经济",
-    "title": "中国制造业景气小幅回升",
-    "summary": "国家统计局公布11月制造业采购经理指数为49.4，较上月提高0.1个百分点，仍低于50的荣枯线；PMI不等于GDP增速。",
-    "url": "https://www.stats.gov.cn/sj/sjjd/202611/t20261130_1965954.html",
-    "status": "官方统计 · 来源已查阅",
-    "impact": "risk",
-    "id": "20261130-pmi"
-  },
-  {
-    "date": "2026-11-30",
-    "category": "经济",
-    "title": "美股十一月整体承压",
-    "summary": "十一月最后一个交易日美股反弹，但标普500与纳斯达克综合指数整月仍下跌，单日反弹不能确认趋势反转。",
-    "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/",
-    "status": "媒体报道 · 来源已查阅",
-    "id": "20261130-us-market"
-  },
-  {
-    "date": "2026-11-30",
-    "category": "算力",
-    "title": "AWS re:Invent进入会期",
-    "summary": "AWS年度大会启动，官方议程关注AI基础设施、智能体及开发工具。后续产品发布与性能尚不预判。",
-    "url": "https://aws.amazon.com/events/reinvent/",
-    "status": "官方议程 · 新品待复核",
-    "id": "20261130-aws"
-  },
-  {
-    "date": "2026-11-30",
     "category": "算力",
     "title": "英伟达扩大海外算力合规措施",
     "summary": "媒体报道英伟达将落实先进算力远程访问限制，并扩大部分海外客户的合规措施；这是此前政策的执行进展，不重复计入算力限制。",
