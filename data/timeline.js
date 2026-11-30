@@ -1,99 +1,271 @@
 window.SILICON_HISTORY=[
   {
+    "date": "2026-01-05",
+    "category": "算力",
+    "title": "英伟达发布Rubin算力平台",
+    "summary": "英伟达公布六芯片协同平台，强调训练和推理效率提升；实际部署效果取决于交付与应用。",
+    "url": "https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-02-05",
+    "category": "模型",
+    "title": "GPT-5.3-Codex发布",
+    "summary": "OpenAI推出面向编程及专业计算机任务的智能体模型。",
+    "url": "https://openai.com/index/introducing-gpt-5-3-codex/",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-02-16",
+    "category": "模型",
+    "title": "阿里发布Qwen3.5",
+    "summary": "阿里公开Qwen3.5系列首个开放权重多模态模型，推动模型竞争和部署选择。",
+    "url": "https://alihome.alibaba-inc.com/en-US/document-1960233590314762240",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-03-16",
+    "category": "算力",
+    "title": "Rubin平台进入量产阶段",
+    "summary": "英伟达称七款新芯片进入全面生产，供货和部署仍需时间。",
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Vera-Rubin-Opens-Agentic-AI-Frontier/default.aspx",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-03-20",
+    "category": "治理",
+    "title": "美国公布全国AI立法框架",
+    "summary": "白宫提出全国统一的AI立法建议；建议本身不是已经通过的法律。",
+    "url": "https://www.whitehouse.gov/releases/2026/03/president-donald-j-trump-unveils-national-ai-legislative-framework/",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-04-16",
+    "category": "能源",
+    "title": "国际能源署发布AI与能源研究",
+    "summary": "报告分析数据中心电力需求、能源供给和电网扩容约束。",
+    "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-04-23",
+    "category": "模型",
+    "title": "OpenAI发布GPT-5.5",
+    "summary": "OpenAI推出新模型，随后于4月24日开放API。",
+    "url": "https://openai.com/index/introducing-gpt-5-5/",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-05-07",
+    "category": "治理",
+    "title": "欧盟就简化AI法案规则达成临时协议",
+    "summary": "欧盟理事会和议会就调整高风险AI等合规规则达成临时协议。",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/05/07/artificial-intelligence-council-and-parliament-agree-to-simplify-and-streamline-rules/",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-06-09",
+    "category": "模型",
+    "title": "Anthropic发布Fable 5与Mythos 5",
+    "summary": "Anthropic公布前沿模型及配套安全措施。",
+    "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-06-29",
+    "category": "治理",
+    "title": "欧盟理事会正式批准AI规则简化方案",
+    "summary": "理事会通过相关立法，调整高风险AI规则的实施安排。",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-07-08",
+    "category": "经济",
+    "title": "IMF发布全球经济展望更新",
+    "summary": "IMF指出AI相关需求推动融入全球科技价值链的经济体，同时战争等因素带来风险。",
+    "url": "https://www.imf.org/en/publications/weo/issues/2026/07/08/world-economic-outlook-update-july-2026",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-07-16",
+    "category": "治理",
+    "title": "世界人工智能合作组织成立协定签署",
+    "summary": "外交部公布在上海举行成立协定签署仪式的消息。",
+    "url": "https://www.fmprc.gov.cn/mfa_eng/wjb/wjbz/hd/202607/t20260717_11984747.html",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-08-02",
+    "category": "治理",
+    "title": "欧盟AI透明度义务生效",
+    "summary": "欧盟开始执行新的透明度规定，部分既有系统标记要求设有过渡期。",
+    "url": "https://commission.europa.eu/news-and-media/news/safer-and-more-transparent-ai-2026-08-02_en",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-09-03",
+    "category": "模型",
+    "title": "OpenAI推出GPT-6 Astra",
+    "summary": "OpenAI发布新一代前沿模型。",
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-09-29",
+    "category": "治理",
+    "title": "美国行政命令调整AI官方术语",
+    "summary": "美国白宫要求行政机构在法律允许范围内改用Super Intelligence等术语，并要求提出相关定义建议。",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-10-13",
+    "category": "经济",
+    "title": "IMF秋季经济展望关注AI投资",
+    "summary": "IMF分析AI投资扩张与全球经济增长的关系，并讨论风险。",
+    "url": "https://www.imf.org/en/Publications/WEO/issues/2026/10/13/world-economic-outlook-october-2026",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-10-14",
+    "category": "能源",
+    "title": "国际能源署发布Powering AI报告",
+    "summary": "报告分析数据中心投资对电网、价格、排放和用水的影响。",
+    "url": "https://www.iea.org/reports/powering-artificial-intelligence/",
+    "status": "来源已查阅"
+  },
+  {
+    "date": "2026-11-10",
+    "category": "模型",
+    "title": "Gemini 4 Carbon模型卡发布",
+    "summary": "Google DeepMind公布新模型评估和能力资料。",
+    "url": "https://deepmind.google/models/model-cards/gemini-4-carbon/",
+    "status": "来源已查阅"
+  },
+  {
     "date": "2026-11-12",
     "title": "英伟达宣布CEO变更",
     "summary": "英伟达公告黄仁勋辞去总裁、首席执行官及董事职务；算力产业面临新的管理层不确定性。",
     "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
-    "status": "官方公告",
-    "scene": "采购部门暂停签署新一批计算资源合同。你的试验配额需要重新评估。"
+    "status": "官方公告 · 原档案待复核",
+    "scene": "采购部门暂停签署新一批计算资源合同。你的试验配额需要重新评估。",
+    "category": "算力"
   },
   {
     "date": "2026-11-18",
     "title": "AI参与科研任务的内部评估",
     "summary": "OpenAI公开科研任务加速评估，内部任务表现并不等于所有科研场景。",
     "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
-    "status": "机构报告",
-    "scene": "研发主管要求你完成一个可独立复核的研究任务。"
+    "status": "机构报告 · 原档案待复核",
+    "scene": "研发主管要求你完成一个可独立复核的研究任务。",
+    "category": "科研"
   },
   {
     "date": "2026-11-20",
     "title": "药物化学推理基准",
     "summary": "OpenAI发布MedChemBench，用于评估模型处理药物化学研究问题的能力。",
     "url": "https://openai.com/index/introducing-medchembench/",
-    "status": "机构报告",
-    "scene": "一家合作实验室提出使用模型辅助分析，但所有结论须由人类专家验收。"
+    "status": "机构报告 · 原档案待复核",
+    "scene": "一家合作实验室提出使用模型辅助分析，但所有结论须由人类专家验收。",
+    "category": "科研"
   },
   {
     "date": "2026-11-21",
     "title": "数学形式化验证引发关注",
     "summary": "Lean与Mathlib社区发布黎曼猜想相关形式化证明的核验声明；传统学术审查与奖项认定仍有区别。",
     "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-    "status": "社区核验声明",
-    "scene": "审查委员会要求将你提交的证明交给独立检查器。"
+    "status": "社区核验声明 · 原档案待复核",
+    "scene": "审查委员会要求将你提交的证明交给独立检查器。",
+    "category": "科研"
   },
   {
     "date": "2026-11-23",
     "title": "英伟达宣布黄仁勋复职",
     "summary": "英伟达公告黄仁勋重新担任总裁、CEO及董事。",
     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/",
-    "status": "官方公告",
-    "scene": "此前暂停的计算资源采购进入重新审批。"
+    "status": "官方公告 · 原档案待复核",
+    "scene": "此前暂停的计算资源采购进入重新审批。",
+    "category": "算力"
   },
   {
     "date": "2026-11-23",
     "title": "智能体改进量子算法",
     "summary": "Google DeepMind公布结合多个智能体和形式化验证的量子算法研究。",
     "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "status": "机构研究",
-    "scene": "研究团队希望将你的计算资源用于可验证算法优化。"
+    "status": "机构研究 · 原档案待复核",
+    "scene": "研究团队希望将你的计算资源用于可验证算法优化。",
+    "category": "科研"
   },
   {
     "date": "2026-11-24",
     "title": "矩阵乘法复杂度研究",
     "summary": "OpenAI公布关于矩阵乘法指数9/4的研究主张，完整下界及适用范围仍待独立审查。",
     "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md",
-    "status": "研究主张",
-    "scene": "数学部门提交一份新的理论方案，需要你决定是否投入资源复核。"
+    "status": "研究主张 · 原档案待复核",
+    "scene": "数学部门提交一份新的理论方案，需要你决定是否投入资源复核。",
+    "category": "科研"
   },
   {
     "date": "2026-11-24",
     "title": "前沿模型安全争论",
     "summary": "Axios报道前沿模型发布前的安全争议；并非已经决定停止发布。",
     "url": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks",
-    "status": "媒体报道",
-    "scene": "安全审查部门要求为新功能增加独立验收。"
+    "status": "媒体报道 · 原档案待复核",
+    "scene": "安全审查部门要求为新功能增加独立验收。",
+    "category": "治理"
   },
   {
     "date": "2026-11-26",
     "title": "东南亚服务器出货限制报道",
     "summary": "媒体报道部分英伟达服务器出货受出口许可要求影响，具体范围以正式规则为准。",
     "url": "https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports-5052112",
-    "status": "媒体报道",
-    "scene": "海外计算资源交付延期。运营团队要求重新安排已获授权的预算。"
+    "status": "媒体报道 · 原档案待复核",
+    "scene": "海外计算资源交付延期。运营团队要求重新安排已获授权的预算。",
+    "category": "算力"
+  },
+  {
+    "date": "2026-11-26",
+    "category": "算力",
+    "title": "路透报道美国新规影响海外算力获取",
+    "summary": "路透报道11月19日生效的许可要求限制中国企业通过部分海外数据中心获取先进算力。",
+    "url": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/",
+    "status": "来源已查阅"
   },
   {
     "date": "2026-11-27",
     "title": "蛋白质生成研究",
     "summary": "Nature Machine Intelligence发表ProDiT相关研究；预测功能仍需实验验证。",
     "url": "https://www.nature.com/articles/s42256-026-01329-2",
-    "status": "论文",
-    "scene": "生物研究部门希望获得计算额度，验证一批候选结构。"
+    "status": "论文 · 原档案待复核",
+    "scene": "生物研究部门希望获得计算额度，验证一批候选结构。",
+    "category": "科研"
   },
   {
     "date": "2026-11-27",
     "title": "OpenAI与苹果诉讼",
     "summary": "路透报道OpenAI反诉苹果；当事人指控尚未获得法院裁决。",
     "url": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/",
-    "status": "媒体报道",
-    "scene": "法务部门提醒你，所有数据、代码与合作权限都必须有明确授权。"
+    "status": "媒体报道 · 原档案待复核",
+    "scene": "法务部门提醒你，所有数据、代码与合作权限都必须有明确授权。",
+    "category": "治理"
   },
   {
     "date": "2026-11-29",
     "title": "OPEC+产量安排仍有分歧",
     "summary": "路透报道成员国就2027年关键产量安排仍存在争议。",
     "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
-    "status": "媒体报道",
-    "scene": "数据中心运营方要求控制能源支出，新增计算预算需要审批。"
+    "status": "媒体报道 · 原档案待复核",
+    "scene": "数据中心运营方要求控制能源支出，新增计算预算需要审批。",
+    "category": "能源"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "经济",
+    "title": "芯片公司治理问题影响市场关注",
+    "summary": "路透报道市场关注英伟达治理风险、开发者会议及预定国会问询；未来问询结果尚未发生。",
+    "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/",
+    "status": "来源已查阅"
   }
 ];
 window.SILICON_SCENES=[
