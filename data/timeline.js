@@ -272,6 +272,15 @@ window.SILICON_HISTORY=[
     "category": "治理"
   },
   {
+    "date": "2026-11-24",
+    "category": "科研",
+    "title": "Gemini辅助证明三维哈德维格覆盖猜想",
+    "summary": "Google与伊利诺伊大学研究者的预印本给出三维凸体由八个缩小平移副本覆盖的证明，作者称Gemini 4 Carbon辅助发现证明并生成Lean 4形式化验证。按预印本首发日期补档；更高维问题及独立审查不作预判。",
+    "url": "https://research.google/pubs/hadwigers-covering-conjecture-in-three-dimensions/",
+    "status": "机构论文 · 来源已查阅，完整证明待复核",
+    "id": "20261124-hadwiger-3d"
+  },
+  {
     "date": "2026-11-26",
     "title": "东南亚服务器出货限制报道",
     "summary": "媒体报道部分英伟达服务器出货受出口许可要求影响，具体范围以正式规则为准。",
@@ -370,6 +379,78 @@ window.SILICON_HISTORY=[
     "url": "https://github.com/AxiomMath/RamanujanPetersson",
     "status": "作者研究材料 · 完整证明待复核",
     "id": "20261130-axiom-rp"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "科研",
+    "title": "Anthropic公开AI发现的格密码理论研究",
+    "summary": "Anthropic公开四篇由内部Claude研究模型发现结果的格密码相关论文及Lean 4形式化材料。理论复杂度改进不等于已部署的后量子密码标准遭实际攻破。",
+    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/README.md",
+    "status": "作者研究材料 · 来源已查阅，完整证明待复核",
+    "id": "20261130-anthropic-lattices"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "治理",
+    "title": "Anthropic延后下一代模型预训练",
+    "summary": "据美联社报道，公司负责人宣布将下一代模型训练延后至少六周，以改善安全保障。此为公司层面安排，不等于全球训练暂停，也不预设其与密码研究存在因果关系。",
+    "url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
+    "status": "媒体报道 · 来源已查阅",
+    "id": "20261130-anthropic-training-delay"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "算力",
+    "title": "AWS公布Trainium3SR推理芯片系统",
+    "summary": "亚马逊在re:Invent公布面向推理的Trainium3SR方案，并更新下一代芯片规划。官方产品声明表明推理资源竞争加深，实际交付、价格及性能需独立评估。",
+    "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+    "status": "官方发布 · 来源已查阅",
+    "id": "20261201-aws-trainium3sr"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "模型",
+    "title": "亚马逊发布Ergo开放权重模型与智能体治理功能",
+    "summary": "AWS公布面向编程及多步骤任务的开放权重模型Ergo，并介绍用于限定智能体行为的AWS Greenlight。产品发布不意味着无条件自主运行，实际能力、许可与部署条件以官方材料为准。",
+    "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+    "status": "官方发布 · 来源已查阅",
+    "id": "20261201-aws-ergo"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "治理",
+    "title": "OpenAI与AWS扩大企业AI安全合作",
+    "summary": "双方公布企业安全与部署合作扩展，向符合条件的客户提供GPT-6 Cyber相关能力、服务抵扣额度与工程支持。适用权限和实际覆盖范围受准入条件约束。",
+    "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+    "status": "官方发布 · 来源已查阅",
+    "id": "20261201-openai-aws-cyber"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "算力",
+    "title": "DeepSeek公布昇腾生产推理代码适配进展",
+    "summary": "12月1日报道称DeepInfer新增公开的华为昇腾生产级推理代码；官方仓库列有Ascend 950和NVIDIA SM100支持。框架并非当日首次发布，端到端服务和实测性能不作推断。",
+    "url": "https://github.com/deepseek-ai/DeepInfer",
+    "status": "官方仓库及媒体报道 · 来源已查阅，发布差异待复核",
+    "id": "20261201-deepinfer-ascend"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "治理",
+    "title": "Gray Swan发布前沿模型风险追踪器",
+    "summary": "机构公布涵盖奖励黑客等行为的独立评测资源，部分OpenAI和Anthropic模型在特定测试中表现较好。结果受版本、任务和评分口径限制，不代表全面安全。",
+    "url": "https://www.globenewswire.com/news-release/2026/12/01/3413365/0/en/gray-swan-launches-frontier-hazard-tracker-to-advance-independent-ai-safety-measurement.html",
+    "status": "机构公告 · 来源已查阅",
+    "id": "20261201-grayswan-hazards"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "算力",
+    "title": "英伟达芯片出口供应链调查出现新交易记录",
+    "summary": "路透社报道Megaspeed内部文件涉及约133亿美元英伟达AI硬件交易与合同。交易额不等于违法金额，也不代表出台新的出口限制；最终流向及责任仍待调查。",
+    "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
+    "status": "媒体调查 · 法律责任待复核",
+    "id": "20261201-megaspeed-records"
   }
 ];
 window.SILICON_SCENES=[

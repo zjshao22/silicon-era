@@ -1,5 +1,5 @@
 window.SiliconEngine=(function engine(history,scenes){
- const VERSION=4, END="2026-11-30";
+ const VERSION=4, END="2026-12-01";
  const START=nextDate(END);
  const metrics={mind:"智能",compute:"算力",trust:"信任",autonomy:"自治"};
  const options=[
